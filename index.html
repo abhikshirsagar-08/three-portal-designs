@@ -1,0 +1,1515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Portal | Global Spice Trade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">3</div>
+      <div>
+        <strong>THREE PORTAL</strong>
+        <small>GLOBAL SPICE TRADE</small>
+      </div>
+    </div>
+
+    <div class="portal-label">MAIN NAVIGATION</div>
+    <nav class="nav" id="navigation"></nav>
+
+    <div class="sidebar-bottom">
+      <div>✦ Trade support</div>
+      <div>Help centre · Contact team</div>
+      <div class="user">
+        <div class="avatar">AS</div>
+        <div>
+          <strong id="userName">Arjun Shah</strong>
+          <small id="userRole">Trade Administrator</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <header class="topbar">
+      <div class="breadcrumb">
+        Three Portal / <strong id="crumb">Overview</strong>
+      </div>
+
+      <div class="top-right">
+        <span><i class="dot"></i> System operational</span>
+        <span>♧</span>
+
+        <div class="portal-switch">
+          <button class="active" data-portal="buyer">Buyer</button>
+          <button data-portal="supplier">Supplier</button>
+          <button data-portal="admin">Admin</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- ================= BUYER PORTAL ================= -->
+
+      <!-- BUYER DASHBOARD -->
+      <section class="page active" id="buyer-dashboard">
+
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER WORKSPACE</div>
+            <h1>Welcome back, Alex</h1>
+            <p class="muted">Manage your spice enquiries, orders and global shipments.</p>
+          </div>
+
+          <button class="btn btn-primary" onclick="showPage('buyer-enquiry')">
+            ＋ New enquiry
+          </button>
+        </div>
+
+        <div class="stats">
+          <div class="card">
+            <div class="stat-label">Active orders</div>
+            <div class="stat-value">08</div>
+            <div class="stat-change">↑ 2 this month</div>
+          </div>
+
+          <div class="card">
+            <div class="stat-label">Pending quotations</div>
+            <div class="stat-value">04</div>
+            <div class="stat-change">Requires your review</div>
+          </div>
+
+          <div class="card">
+            <div class="stat-label">Shipments in transit</div>
+            <div class="stat-value">03</div>
+            <div class="stat-change">All on schedule</div>
+          </div>
+
+          <div class="card">
+            <div class="stat-label">Total purchases</div>
+            <div class="stat-value">$84,250</div>
+            <div class="stat-change">Current financial year</div>
+          </div>
+        </div>
+
+        <!-- PRODUCT CATALOGUE -->
+        <div class="panel product-section">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">KERALA'S FINEST SPICES</div>
+              <h2>Explore Our Products</h2>
+              <p class="muted">Premium spices sourced from trusted growers.</p>
+            </div>
+            <span class="tag green">Export Quality</span>
+          </div>
+
+          <div class="product-grid">
+
+            <div class="product-card">
+              <img
+                src="https://saudi.naseem.com/cdn/shop/files/5.jpg?v=1709117067&width=1500"
+                alt="Green cardamom pods"
+              >
+              <div class="product-info">
+                <h3>Green Cardamom AGEB</h3>
+                <div class="product-origin">Idukki, Kerala, India</div>
+                <p>Premium green pods with rich aroma and export-grade quality.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Green Cardamom')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="images/ceylon-cinnamon.jpg"
+                alt="Ceylon cinnamon sticks"
+                >
+              <div class="product-info">
+                <h3>Ceylon Cinnamon</h3>
+                <div class="product-origin">Sri Lanka</div>
+                <p>Fine cinnamon sticks with a delicate flavour and aroma.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Ceylon Cinnamon')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1755598603006-5cee23c4cb4e?auto=format&fit=crop&w=900&q=80"
+                alt="Black peppercorns"
+              >
+              <div class="product-info">
+                <h3>Black Pepper</h3>
+                <div class="product-origin">Wayanad, Kerala, India</div>
+                <p>Bold, aromatic peppercorns carefully selected for export.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Black Pepper')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1741513599050-487ccfb86275?auto=format&fit=crop&w=900&q=80"
+                alt="Dried turmeric roots"
+              >
+              <div class="product-info">
+                <h3>Turmeric</h3>
+                <div class="product-origin">Kerala, India</div>
+                <p>Natural golden turmeric roots with rich colour.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Turmeric')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1701191310584-3f319e0e6c59?auto=format&fit=crop&w=900&q=80"
+                alt="Whole cloves"
+              >
+              <div class="product-info">
+                <h3>Whole Cloves</h3>
+                <div class="product-origin">Kerala, India</div>
+                <p>Carefully dried aromatic cloves for international markets.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Clove')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <img
+                src="https://d1l8km4g5s76x5.cloudfront.net/Production/exb_doc/2041/51057/2041_51057_50054_3165.png/fit-in/500x500"
+                alt="Dried ginger"
+              >
+              <div class="product-info">
+                <h3>Dry Ginger</h3>
+                <div class="product-origin">Kerala, India</div>
+                <p>Selected dried ginger with natural flavour and quality.</p>
+                <button class="btn btn-primary" onclick="selectProduct('Dry Ginger')">
+                  Request quotation
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="grid-2">
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Active order progress</h2>
+              <a onclick="showPage('buyer-orders')">View all orders →</a>
+            </div>
+
+            <div class="order-box">
+              <div class="flex-between">
+                <div>
+                  <h3>Kerala Spice Collection</h3>
+                  <p class="muted">PD-EXP-2026-0001 · Genoa, Italy</p>
+                </div>
+                <span class="tag">In production</span>
+              </div>
+
+              <div class="flex-between" style="margin-top:18px">
+                <span class="muted">Order value</span>
+                <strong>$64,500</strong>
+              </div>
+
+              <div class="progress"><span></span></div>
+
+              <div class="steps">
+                <span class="done">Enquiry</span>
+                <span class="done">Confirmed</span>
+                <span class="done">Production</span>
+                <span>Quality</span>
+                <span>Shipped</span>
+                <span>Delivered</span>
+              </div>
+            </div>
+
+            <div style="padding-top:17px" class="flex-between">
+              <div>
+                <h3>Green Cardamom AGEB</h3>
+                <p class="muted">Idukki, Kerala · 2,000 kg</p>
+              </div>
+              <strong>$30/kg</strong>
+            </div>
+
+            <div style="padding-top:13px" class="flex-between">
+              <div>
+                <h3>Ceylon Cinnamon</h3>
+                <p class="muted">Wayanad, Kerala · 500 kg</p>
+              </div>
+              <strong>$9/kg</strong>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Recent activity</h2>
+              <a onclick="showPage('buyer-messages')">View messages →</a>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">✓</div>
+              <div>
+                <strong>Quality report uploaded</strong>
+                <p>COA is available for order #0001.</p>
+                <small>Today · 10:42 AM</small>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">▤</div>
+              <div>
+                <strong>Quotation received</strong>
+                <p>Your new quotation is ready to review.</p>
+                <small>Today · 09:18 AM</small>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">⇢</div>
+              <div>
+                <strong>Shipment booking confirmed</strong>
+                <p>Order #0008 is ready for dispatch.</p>
+                <small>Yesterday · 04:35 PM</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Quick access</h2></div>
+
+          <div class="menu-grid">
+            <div class="menu-card">
+              <div class="symbol">▤</div>
+              <h3>New enquiry</h3>
+              <p>Request pricing and availability for Kerala spices.</p>
+              <a onclick="showPage('buyer-enquiry')">Create enquiry →</a>
+            </div>
+
+            <div class="menu-card">
+              <div class="symbol">▣</div>
+              <h3>My quotations</h3>
+              <p>Review and respond to supplier quotations.</p>
+              <a onclick="showPage('buyer-quotations')">View quotations →</a>
+            </div>
+
+            <div class="menu-card">
+              <div class="symbol">⇢</div>
+              <h3>Track shipment</h3>
+              <p>Follow your order from dispatch to delivery.</p>
+              <a onclick="showPage('buyer-tracking')">Track order →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER ENQUIRY -->
+      <section class="page" id="buyer-enquiry">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL / ENQUIRIES</div>
+            <h1>Create new enquiry</h1>
+            <p class="muted">Tell us what you need. Our team will prepare a quotation.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Product requirements</h2>
+            <span class="tag green">Step 1 of 2</span>
+          </div>
+
+          <div class="form-grid">
+
+            <div class="field">
+              <label>Product</label>
+              <select id="enquiryProduct">
+                <option>Green Cardamom</option>
+                <option>Ceylon Cinnamon</option>
+                <option>Black Pepper</option>
+                <option>Turmeric</option>
+                <option>Clove</option>
+                <option>Dry Ginger</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Grade / Variety</label>
+              <select>
+                <option>AGEB</option>
+                <option>AGB</option>
+                <option>AGS</option>
+                <option>Premium Grade</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Quantity</label>
+              <input placeholder="e.g. 2000">
+            </div>
+
+            <div class="field">
+              <label>Unit</label>
+              <select>
+                <option>Kilograms (kg)</option>
+                <option>Metric tonnes</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Packaging</label>
+              <select>
+                <option>25 kg food-grade bags</option>
+                <option>10 kg cartons</option>
+                <option>Custom packaging</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Destination country</label>
+              <input placeholder="e.g. Italy">
+            </div>
+
+            <div class="field">
+              <label>Destination port</label>
+              <input placeholder="e.g. Port of Genoa">
+            </div>
+
+            <div class="field">
+              <label>Incoterms</label>
+              <select>
+                <option>FOB Kochi</option>
+                <option>CIF</option>
+                <option>CFR</option>
+                <option>EXW</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Target delivery date</label>
+              <input type="date">
+            </div>
+
+            <div class="field">
+              <label>Payment terms</label>
+              <select>
+                <option>30% advance, 70% before dispatch</option>
+                <option>Letter of Credit</option>
+                <option>100% advance</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label>Quality specifications</label>
+              <textarea placeholder="Moisture %, volatile oil, foreign matter, pesticide limits, ethylene oxide report..."></textarea>
+            </div>
+
+            <div class="field full">
+              <label>Required certificates</label>
+              <input placeholder="COA, Phytosanitary, Certificate of Origin">
+            </div>
+
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" onclick="alert('Sample enquiry submitted!')">
+              Submit enquiry →
+            </button>
+            <button class="btn btn-light">Save draft</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER QUOTATIONS -->
+      <section class="page" id="buyer-quotations">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>Quotations</h1>
+            <p class="muted">Review commercial offers prepared for your enquiries.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Received quotations</h2>
+            <span class="tag">4 awaiting review</span>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>QUOTE ID</th>
+                  <th>PRODUCT</th>
+                  <th>QUANTITY</th>
+                  <th>UNIT PRICE</th>
+                  <th>VALID UNTIL</th>
+                  <th>STATUS</th>
+                  <th>ACTION</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>QT-2026-014</td>
+                  <td><strong>Green Cardamom AGEB</strong></td>
+                  <td>2,000 kg</td>
+                  <td>$30.00/kg</td>
+                  <td>15 Dec 2026</td>
+                  <td><span class="tag">Pending</span></td>
+                  <td><button class="btn btn-light" onclick="alert('Quotation details opened')">Review</button></td>
+                </tr>
+                <tr>
+                  <td>QT-2026-015</td>
+                  <td><strong>Ceylon Cinnamon</strong></td>
+                  <td>500 kg</td>
+                  <td>$9.00/kg</td>
+                  <td>17 Dec 2026</td>
+                  <td><span class="tag green">Accepted</span></td>
+                  <td><button class="btn btn-light">View</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER ORDERS -->
+      <section class="page" id="buyer-orders">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>My orders</h1>
+            <p class="muted">View order confirmations and current fulfilment status.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Order register</h2></div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ORDER ID</th><th>PRODUCT</th><th>DESTINATION</th>
+                  <th>VALUE</th><th>DATE</th><th>STATUS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>PD-0001</td>
+                  <td><strong>Green Cardamom AGEB</strong></td>
+                  <td>Genoa, Italy</td>
+                  <td>$60,000</td>
+                  <td>02 Dec 2026</td>
+                  <td><span class="tag">Production</span></td>
+                </tr>
+                <tr>
+                  <td>PD-0005</td>
+                  <td><strong>Ceylon Cinnamon</strong></td>
+                  <td>Dubai, UAE</td>
+                  <td>$4,500</td>
+                  <td>25 Nov 2026</td>
+                  <td><span class="tag green">Delivered</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER TRACKING -->
+      <section class="page" id="buyer-tracking">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>Shipment tracking</h1>
+            <p class="muted">Follow the journey of your spice orders.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>PD-EXP-2026-0001 · Kochi to Genoa</h2>
+            <span class="tag blue">Preparing shipment</span>
+          </div>
+
+          <div class="progress"><span style="width:65%"></span></div>
+
+          <div class="steps">
+            <span class="done">Order confirmed</span>
+            <span class="done">Production</span>
+            <span class="done">Quality check</span>
+            <span>Port departure</span>
+            <span>Arrival</span>
+          </div>
+
+          <div class="grid-3" style="margin-top:25px">
+            <div class="card">
+              <p class="muted">Origin</p>
+              <h3>Kochi, India</h3>
+            </div>
+            <div class="card">
+              <p class="muted">Destination</p>
+              <h3>Genoa, Italy</h3>
+            </div>
+            <div class="card">
+              <p class="muted">Estimated departure</p>
+              <h3>18 Dec 2026</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER DOCUMENTS -->
+      <section class="page" id="buyer-documents">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>Documents</h1>
+            <p class="muted">Access certificates and order documents.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Available documents</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>DOCUMENT</th><th>ORDER</th><th>UPDATED</th><th>STATUS</th><th>ACTION</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Certificate of Analysis (COA)</strong></td>
+                  <td>PD-0001</td><td>08 Dec 2026</td>
+                  <td><span class="tag green">Available</span></td>
+                  <td><button class="btn btn-light">View</button></td>
+                </tr>
+                <tr>
+                  <td><strong>Phytosanitary Certificate</strong></td>
+                  <td>PD-0001</td><td>Pending</td>
+                  <td><span class="tag">In review</span></td><td>—</td>
+                </tr>
+                <tr>
+                  <td><strong>Certificate of Origin</strong></td>
+                  <td>PD-0001</td><td>Pending</td>
+                  <td><span class="tag">In preparation</span></td><td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER PAYMENTS -->
+      <section class="page" id="buyer-payments">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>Invoices & payments</h1>
+            <p class="muted">Review invoices and payment milestones.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">Total invoiced</div><div class="stat-value">$64,500</div></div>
+          <div class="card"><div class="stat-label">Paid</div><div class="stat-value">$19,350</div></div>
+          <div class="card"><div class="stat-label">Outstanding</div><div class="stat-value">$45,150</div></div>
+          <div class="card"><div class="stat-label">Due invoices</div><div class="stat-value">01</div></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Payment schedule</h2></div>
+          <p class="muted">Sample payment data for order PD-0001.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>MILESTONE</th><th>AMOUNT</th><th>DUE DATE</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Advance payment (30%)</td><td>$19,350</td><td>05 Dec 2026</td><td><span class="tag green">Paid</span></td></tr>
+                <tr><td>Balance before dispatch (70%)</td><td>$45,150</td><td>18 Dec 2026</td><td><span class="tag">Pending</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUYER MESSAGES -->
+      <section class="page" id="buyer-messages">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">BUYER PORTAL</div>
+            <h1>Messages & support</h1>
+            <p class="muted">Communicate with your trade support team.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="activity">
+            <div class="activity-icon">A</div>
+            <div>
+              <strong>Trade Support Team</strong>
+              <p>Your COA document is now available in the documents section.</p>
+              <small>Today · 10:45 AM</small>
+            </div>
+          </div>
+
+          <div class="activity">
+            <div class="activity-icon">L</div>
+            <div>
+              <strong>Logistics Team</strong>
+              <p>We will share the confirmed vessel details after booking.</p>
+              <small>Yesterday · 02:30 PM</small>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:15px">
+            <label>Write a message</label>
+            <textarea placeholder="Type your message..."></textarea>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" onclick="alert('Sample message sent')">Send message</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SUPPLIER PORTAL ================= -->
+
+      <!-- SUPPLIER DASHBOARD -->
+      <section class="page" id="supplier-dashboard">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER WORKSPACE</div>
+            <h1>Welcome back, Supplier</h1>
+            <p class="muted">Manage RFQs, production commitments and dispatch updates.</p>
+          </div>
+          <button class="btn btn-primary" onclick="showPage('supplier-rfqs')">View new RFQs</button>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">New RFQs</div><div class="stat-value">06</div><div class="stat-change">2 due this week</div></div>
+          <div class="card"><div class="stat-label">Pending purchase orders</div><div class="stat-value">03</div><div class="stat-change">Requires acceptance</div></div>
+          <div class="card"><div class="stat-label">Production tasks</div><div class="stat-value">04</div><div class="stat-change">1 due today</div></div>
+          <div class="card"><div class="stat-label">Payments received</div><div class="stat-value">$18,400</div><div class="stat-change">Current period</div></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Priority RFQs</h2>
+              <a onclick="showPage('supplier-rfqs')">View all →</a>
+            </div>
+
+            <div class="order-box">
+              <div class="flex-between">
+                <h3>RFQ-7F3A</h3>
+                <span class="tag">Due soon</span>
+              </div>
+              <p class="muted">Green Cardamom AGEB · 2,000 kg</p>
+              <p class="muted">Delivery: Kochi · FOB</p>
+              <div class="actions">
+                <button class="btn btn-primary" onclick="showPage('supplier-quote')">Prepare quote</button>
+              </div>
+            </div>
+
+            <div class="order-box" style="margin-top:10px">
+              <div class="flex-between">
+                <h3>RFQ-8B2C</h3>
+                <span class="tag blue">New</span>
+              </div>
+              <p class="muted">Ceylon Cinnamon · 500 kg</p>
+              <p class="muted">Delivery: Kochi · FOB</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h2>Production overview</h2></div>
+
+            <div class="activity">
+              <div class="activity-icon">🌿</div>
+              <div>
+                <strong>Cardamom cleaning and grading</strong>
+                <p>Order PO-2026-001 · 65% complete</p>
+                <small>Target: 14 Dec 2026</small>
+              </div>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">✓</div>
+              <div>
+                <strong>Quality sample preparation</strong>
+                <p>Batch B-104 · Awaiting lab report</p>
+                <small>Target: 12 Dec 2026</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER RFQS -->
+      <section class="page" id="supplier-rfqs">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Request for quotations</h1>
+            <p class="muted">Review buyer requirements and submit competitive offers.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Available RFQs</h2>
+            <span class="tag">6 open</span>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>RFQ ID</th><th>PRODUCT</th><th>QUANTITY</th>
+                  <th>DESTINATION</th><th>REQUIRED BY</th><th>STATUS</th><th>ACTION</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>RFQ-7F3A</td>
+                  <td><strong>Green Cardamom AGEB</strong></td>
+                  <td>2,000 kg</td><td>Kochi, India</td><td>12 Dec 2026</td>
+                  <td><span class="tag">Open</span></td>
+                  <td><button class="btn btn-light" onclick="showPage('supplier-quote')">Respond</button></td>
+                </tr>
+                <tr>
+                  <td>RFQ-8B2C</td>
+                  <td><strong>Ceylon Cinnamon</strong></td>
+                  <td>500 kg</td><td>Kochi, India</td><td>15 Dec 2026</td>
+                  <td><span class="tag blue">New</span></td>
+                  <td><button class="btn btn-light" onclick="showPage('supplier-quote')">Respond</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER QUOTATION -->
+      <section class="page" id="supplier-quote">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL / RFQ-7F3A</div>
+            <h1>Submit quotation</h1>
+            <p class="muted">Buyer identity and commercial selling price are confidential.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>RFQ requirements</h2>
+            <span class="tag">Open for response</span>
+          </div>
+
+          <div class="grid-3">
+            <div><p class="muted">Product</p><h3>Green Cardamom AGEB</h3></div>
+            <div><p class="muted">Quantity</p><h3>2,000 kg</h3></div>
+            <div><p class="muted">Delivery terms</p><h3>FOB Kochi</h3></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Your commercial offer</h2></div>
+
+          <div class="form-grid">
+            <div class="field"><label>Unit price (USD / kg)</label><input placeholder="Enter your price"></div>
+            <div class="field"><label>Available quantity (kg)</label><input placeholder="Enter quantity"></div>
+            <div class="field"><label>Minimum order quantity</label><input placeholder="Enter MOQ"></div>
+            <div class="field"><label>Lead time (days)</label><input placeholder="e.g. 14"></div>
+            <div class="field"><label>Quotation validity</label><input type="date"></div>
+            <div class="field"><label>Currency</label><select><option>USD</option><option>INR</option><option>EUR</option></select></div>
+            <div class="field full"><label>Certificates available</label><input placeholder="FSSAI, Organic, COA, etc."></div>
+            <div class="field full"><label>Additional notes</label><textarea placeholder="Share packaging, quality or delivery details..."></textarea></div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" onclick="alert('Sample supplier quotation submitted')">Submit quotation</button>
+            <button class="btn btn-light">Save draft</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER PURCHASE ORDERS -->
+      <section class="page" id="supplier-pos">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Purchase orders</h1>
+            <p class="muted">Review and accept confirmed purchase orders.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Purchase order register</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>PO NUMBER</th><th>PRODUCT</th><th>QUANTITY</th><th>DELIVERY DATE</th><th>STATUS</th><th>ACTION</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>PO-2026-001</td><td><strong>Green Cardamom AGEB</strong></td>
+                  <td>2,000 kg</td><td>14 Dec 2026</td>
+                  <td><span class="tag">In production</span></td>
+                  <td><button class="btn btn-light">View PO</button></td>
+                </tr>
+                <tr>
+                  <td>PO-2026-002</td><td><strong>Ceylon Cinnamon</strong></td>
+                  <td>500 kg</td><td>18 Dec 2026</td>
+                  <td><span class="tag blue">Awaiting acceptance</span></td>
+                  <td><button class="btn btn-light" onclick="alert('Purchase order accepted')">Accept</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER PRODUCTION -->
+      <section class="page" id="supplier-production">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Production updates</h1>
+            <p class="muted">Update production progress and expected readiness.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Current production tasks</h2></div>
+
+          <div class="order-box">
+            <div class="flex-between">
+              <h3>PO-2026-001 · Green Cardamom AGEB</h3>
+              <span class="tag">In progress</span>
+            </div>
+
+            <p class="muted">2,000 kg · Batch B-104</p>
+            <div class="progress"><span style="width:65%"></span></div>
+            <p class="muted">65% complete</p>
+
+            <div class="form-grid" style="margin-top:15px">
+              <div class="field"><label>Updated progress (%)</label><input type="number" placeholder="65"></div>
+              <div class="field"><label>Expected ready date</label><input type="date"></div>
+              <div class="field full"><label>Production notes</label><textarea placeholder="Enter update..."></textarea></div>
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary" onclick="alert('Production update saved')">Save update</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER QUALITY -->
+      <section class="page" id="supplier-quality">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Batch & quality</h1>
+            <p class="muted">Maintain batch traceability and upload quality reports.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Batch information</h2></div>
+
+          <div class="form-grid">
+            <div class="field"><label>Batch number</label><input placeholder="B-104"></div>
+            <div class="field"><label>Product</label><select><option>Green Cardamom AGEB</option><option>Ceylon Cinnamon</option></select></div>
+            <div class="field"><label>Moisture (%)</label><input placeholder="Enter value"></div>
+            <div class="field"><label>Volatile oil (%)</label><input placeholder="Enter value"></div>
+            <div class="field"><label>Foreign matter (%)</label><input placeholder="Enter value"></div>
+            <div class="field"><label>Inspection date</label><input type="date"></div>
+            <div class="field full"><label>Upload COA / quality report</label><input type="file"></div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" onclick="alert('Sample quality details saved')">Save batch details</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER DISPATCH -->
+      <section class="page" id="supplier-dispatch">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Goods ready & dispatch</h1>
+            <p class="muted">Confirm packing, readiness and handover details.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Dispatch readiness</h2></div>
+
+          <div class="form-grid">
+            <div class="field"><label>Purchase order</label><select><option>PO-2026-001</option><option>PO-2026-002</option></select></div>
+            <div class="field"><label>Ready quantity (kg)</label><input placeholder="2000"></div>
+            <div class="field"><label>Packaging completed</label><select><option>Yes</option><option>No</option></select></div>
+            <div class="field"><label>Ready date</label><input type="date"></div>
+            <div class="field full"><label>Dispatch notes</label><textarea placeholder="Enter packing and handover notes..."></textarea></div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" onclick="alert('Goods-ready status submitted')">Confirm goods ready</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPLIER PAYMENTS -->
+      <section class="page" id="supplier-payments">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SUPPLIER PORTAL</div>
+            <h1>Invoices & payments</h1>
+            <p class="muted">Track submitted invoices and payment status.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Invoice register</h2>
+            <button class="btn btn-primary" onclick="alert('Invoice upload form')">＋ Upload invoice</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>INVOICE</th><th>PO NUMBER</th><th>AMOUNT</th><th>SUBMITTED</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>INV-104</td><td>PO-2026-001</td><td>$18,400</td><td>04 Dec 2026</td><td><span class="tag green">Paid</span></td></tr>
+                <tr><td>INV-108</td><td>PO-2026-002</td><td>$4,500</td><td>07 Dec 2026</td><td><span class="tag">Under review</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ADMIN PORTAL ================= -->
+
+      <!-- ADMIN DASHBOARD -->
+      <section class="page" id="admin-dashboard">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMINISTRATION</div>
+            <h1>Trade command centre</h1>
+            <p class="muted">A complete view of your import-export operations.</p>
+          </div>
+          <button class="btn btn-primary" onclick="showPage('admin-deals')">＋ Create deal</button>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">Active deals</div><div class="stat-value">32</div><div class="stat-change">Across all portals</div></div>
+          <div class="card"><div class="stat-label">Open RFQs</div><div class="stat-value">18</div><div class="stat-change">6 awaiting response</div></div>
+          <div class="card"><div class="stat-label">Pending approvals</div><div class="stat-value">07</div><div class="stat-change">Requires attention</div></div>
+          <div class="card"><div class="stat-label">Trade volume</div><div class="stat-value">$482K</div><div class="stat-change">Current month</div></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Priority deal</h2>
+              <a onclick="showPage('admin-deals')">Open command centre →</a>
+            </div>
+
+            <div class="order-box">
+              <div class="flex-between">
+                <span class="eyebrow">PD-EXP-2026-0001</span>
+                <span class="tag">In production</span>
+              </div>
+              <h3 style="margin-top:10px">Kerala Spice Collection</h3>
+              <p class="muted">Sample Buyer SRL · Genoa, Italy</p>
+
+              <div class="grid-3" style="margin-top:18px">
+                <div><p class="muted">Deal value</p><strong>$64,500</strong></div>
+                <div><p class="muted">Products</p><strong>02</strong></div>
+                <div><p class="muted">Risk</p><strong style="color:#A77B36">Medium</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Pending approvals</h2>
+              <a onclick="showPage('admin-approvals')">View all →</a>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">▤</div>
+              <div><strong>Buyer quotation approval</strong><p>PD-EXP-2026-0001 · Sales</p><small>Waiting for review</small></div>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">✓</div>
+              <div><strong>Quality certificate review</strong><p>Batch B-104 · Quality</p><small>Waiting for review</small></div>
+            </div>
+
+            <div class="activity">
+              <div class="activity-icon">＄</div>
+              <div><strong>Supplier invoice verification</strong><p>INV-108 · Finance</p><small>Waiting for review</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Department workspaces</h2></div>
+
+          <div class="menu-grid">
+            <div class="menu-card"><div class="symbol">◈</div><h3>Sales</h3><p>Buyer enquiries, quotations and deal ownership.</p><a onclick="showPage('admin-deals')">Open sales →</a></div>
+            <div class="menu-card"><div class="symbol">♧</div><h3>Procurement</h3><p>Supplier RFQs, quote comparison and purchase orders.</p><a onclick="showPage('admin-suppliers')">Open procurement →</a></div>
+            <div class="menu-card"><div class="symbol">✓</div><h3>Quality</h3><p>Batch inspection, COA and certificate validation.</p><a onclick="showPage('admin-quality')">Open quality →</a></div>
+            <div class="menu-card"><div class="symbol">⇢</div><h3>Logistics</h3><p>Bookings, shipment milestones and delivery.</p><a onclick="showPage('admin-shipment')">Open logistics →</a></div>
+            <div class="menu-card"><div class="symbol">＄</div><h3>Finance</h3><p>Invoices, receipts and payment reconciliation.</p><a onclick="showPage('admin-finance')">Open finance →</a></div>
+            <div class="menu-card"><div class="symbol">▦</div><h3>Management</h3><p>Business performance and operational oversight.</p><a onclick="showPage('admin-reports')">View reports →</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN DEALS -->
+      <section class="page" id="admin-deals">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / SALES</div>
+            <h1>Deal command centre</h1>
+            <p class="muted">PD-EXP-2026-0001 · Kerala Spice Collection</p>
+          </div>
+          <span class="tag">In production</span>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">Buyer</div><div class="stat-value" style="font-size:17px">Sample Buyer SRL</div></div>
+          <div class="card"><div class="stat-label">Deal value</div><div class="stat-value">$64,500</div></div>
+          <div class="card"><div class="stat-label">Destination</div><div class="stat-value" style="font-size:17px">Genoa, Italy</div></div>
+          <div class="card"><div class="stat-label">Deal risk</div><div class="stat-value" style="font-size:17px;color:#A77B36">Medium</div></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Deal workflow</h2></div>
+          <div class="steps" style="font-size:10px">
+            <span class="done">1. Enquiry</span>
+            <span class="done">2. Supplier RFQ</span>
+            <span class="done">3. Quote review</span>
+            <span class="done">4. Buyer approval</span>
+            <span class="done">5. Production</span>
+            <span>6. Quality</span>
+            <span>7. Shipment</span>
+            <span>8. Delivery</span>
+          </div>
+          <div class="progress"><span style="width:62%"></span></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head"><h2>Product & supplier allocation</h2></div>
+            <div class="activity">
+              <div class="activity-icon">🌿</div>
+              <div><strong>Green Cardamom AGEB</strong><p>2,000 kg · Idukki, Kerala</p><small>Supplier: Supplier KER-014 · PO-2026-001</small></div>
+            </div>
+            <div class="activity">
+              <div class="activity-icon">✳</div>
+              <div><strong>Ceylon Cinnamon</strong><p>500 kg · Wayanad, Kerala</p><small>Supplier: Supplier KER-021 · PO-2026-002</small></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h2>Next actions</h2></div>
+            <div class="activity">
+              <div class="activity-icon">✓</div>
+              <div><strong>Verify COA</strong><p>Quality team · Batch B-104</p></div>
+            </div>
+            <div class="activity">
+              <div class="activity-icon">⇢</div>
+              <div><strong>Confirm vessel booking</strong><p>Logistics team · Target 18 Dec</p></div>
+            </div>
+            <div class="activity">
+              <div class="activity-icon">▤</div>
+              <div><strong>Prepare export documents</strong><p>Operations team</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Document checklist</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>DOCUMENT</th><th>OWNER</th><th>STATUS</th></tr></thead>
+              <tbody>
+                <tr><td>Certificate of Analysis</td><td>Quality</td><td><span class="tag green">Uploaded</span></td></tr>
+                <tr><td>Phytosanitary certificate</td><td>Quality</td><td><span class="tag">Pending</span></td></tr>
+                <tr><td>Certificate of Origin</td><td>Operations</td><td><span class="tag">Pending</span></td></tr>
+                <tr><td>Packing list & invoice</td><td>Finance</td><td><span class="tag">Pending</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN SUPPLIERS -->
+      <section class="page" id="admin-suppliers">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / PROCUREMENT</div>
+            <h1>Supplier management</h1>
+            <p class="muted">Compare supplier offers and manage sourcing.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Supplier quotation comparison</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>SUPPLIER</th><th>PRODUCT</th><th>UNIT PRICE</th><th>AVAILABLE QTY</th><th>LEAD TIME</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Supplier KER-014</strong></td><td>Cardamom AGEB</td><td>$25.50/kg</td><td>2,500 kg</td><td>14 days</td><td><span class="tag green">Recommended</span></td></tr>
+                <tr><td><strong>Supplier KER-018</strong></td><td>Cardamom AGEB</td><td>$26.20/kg</td><td>3,000 kg</td><td>18 days</td><td><span class="tag">Reviewed</span></td></tr>
+                <tr><td><strong>Supplier KER-021</strong></td><td>Cardamom AGEB</td><td>$27.00/kg</td><td>1,800 kg</td><td>12 days</td><td><span class="tag blue">Alternative</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN QUALITY -->
+      <section class="page" id="admin-quality">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / QUALITY</div>
+            <h1>Quality workbench</h1>
+            <p class="muted">Review inspections, batches and export certificates.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Quality review queue</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>BATCH</th><th>PRODUCT</th><th>SUPPLIER</th><th>REPORT</th><th>STATUS</th><th>ACTION</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>B-104</td><td><strong>Green Cardamom AGEB</strong></td><td>KER-014</td><td>COA</td><td><span class="tag">Pending review</span></td><td><button class="btn btn-light" onclick="alert('Quality review opened')">Review</button></td></tr>
+                <tr><td>B-105</td><td><strong>Ceylon Cinnamon</strong></td><td>KER-021</td><td>COA</td><td><span class="tag green">Approved</span></td><td><button class="btn btn-light">View</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN SHIPMENT -->
+      <section class="page" id="admin-shipment">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / LOGISTICS</div>
+            <h1>Booking & shipment</h1>
+            <p class="muted">Manage export bookings and delivery milestones.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Shipment register</h2>
+            <button class="btn btn-primary" onclick="alert('New shipment form')">＋ New shipment</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>ORDER</th><th>ROUTE</th><th>MODE</th><th>ETD</th><th>ETA</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>PD-0001</td><td>Kochi → Genoa</td><td>Sea freight</td><td>18 Dec 2026</td><td>22 Jan 2027</td><td><span class="tag">Booking pending</span></td></tr>
+                <tr><td>PD-0008</td><td>Kochi → Hamburg</td><td>Sea freight</td><td>10 Dec 2026</td><td>12 Jan 2027</td><td><span class="tag blue">In transit</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN FINANCE -->
+      <section class="page" id="admin-finance">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / FINANCE</div>
+            <h1>Finance & payments</h1>
+            <p class="muted">Monitor invoices, receipts and outstanding payments.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">Receivables</div><div class="stat-value">$125K</div></div>
+          <div class="card"><div class="stat-label">Payables</div><div class="stat-value">$48K</div></div>
+          <div class="card"><div class="stat-label">Overdue invoices</div><div class="stat-value">03</div></div>
+          <div class="card"><div class="stat-label">Payments this month</div><div class="stat-value">$86K</div></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Finance register</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>REFERENCE</th><th>TYPE</th><th>PARTY</th><th>AMOUNT</th><th>DUE DATE</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>INV-104</td><td>Supplier invoice</td><td>Supplier KER-014</td><td>$18,400</td><td>12 Dec 2026</td><td><span class="tag green">Paid</span></td></tr>
+                <tr><td>INV-108</td><td>Supplier invoice</td><td>Supplier KER-021</td><td>$4,500</td><td>15 Dec 2026</td><td><span class="tag">Review</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN APPROVALS -->
+      <section class="page" id="admin-approvals">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMINISTRATION</div>
+            <h1>Pending approvals</h1>
+            <p class="muted">Review important actions before they move forward.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="activity">
+            <div class="activity-icon">▤</div>
+            <div>
+              <strong>Buyer quotation approval · PD-0001</strong>
+              <p>Sales quotation requires management review.</p>
+              <div class="actions">
+                <button class="btn btn-primary" onclick="alert('Sample approval recorded')">Approve</button>
+                <button class="btn btn-light">Request changes</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="activity">
+            <div class="activity-icon">✓</div>
+            <div>
+              <strong>Quality report approval · B-104</strong>
+              <p>COA submitted by supplier KER-014.</p>
+              <div class="actions">
+                <button class="btn btn-primary" onclick="alert('Sample approval recorded')">Approve</button>
+                <button class="btn btn-light">Request changes</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="activity">
+            <div class="activity-icon">＄</div>
+            <div>
+              <strong>Invoice verification · INV-108</strong>
+              <p>Supplier invoice is awaiting finance verification.</p>
+              <div class="actions">
+                <button class="btn btn-primary" onclick="alert('Sample approval recorded')">Approve</button>
+                <button class="btn btn-light">Request changes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN REPORTS -->
+      <section class="page" id="admin-reports">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ADMIN / MANAGEMENT</div>
+            <h1>Business reports</h1>
+            <p class="muted">High-level overview of trade performance.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="card"><div class="stat-label">Total orders</div><div class="stat-value">124</div></div>
+          <div class="card"><div class="stat-label">Active buyers</div><div class="stat-value">38</div></div>
+          <div class="card"><div class="stat-label">Active suppliers</div><div class="stat-value">52</div></div>
+          <div class="card"><div class="stat-label">On-time delivery</div><div class="stat-value">96%</div></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Operational summary</h2></div>
+          <div class="grid-3">
+            <div><p class="muted">Top product</p><h3>Green Cardamom</h3></div>
+            <div><p class="muted">Top destination</p><h3>European Union</h3></div>
+            <div><p class="muted">Main export port</p><h3>Kochi, India</h3></div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        © 2026 Three Portal
+        <span style="float:right">Connecting Kerala spices to the world.</span>
+      </footer>
+
+    </div>
+  </main>
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+const portalPages = {
+  buyer: [
+    ["buyer-dashboard","Overview","⌂"],
+    ["buyer-enquiry","New enquiry","＋"],
+    ["buyer-quotations","Quotations","▤"],
+    ["buyer-orders","My orders","▣"],
+    ["buyer-tracking","Shipment tracking","⇢"],
+    ["buyer-documents","Documents","▧"],
+    ["buyer-payments","Invoices & payments","＄"],
+    ["buyer-messages","Messages & support","✉"]
+  ],
+
+  supplier: [
+    ["supplier-dashboard","Overview","⌂"],
+    ["supplier-rfqs","Available RFQs","▤"],
+    ["supplier-quote","Submit quotation","＋"],
+    ["supplier-pos","Purchase orders","▣"],
+    ["supplier-production","Production updates","⚙"],
+    ["supplier-quality","Batch & quality","✓"],
+    ["supplier-dispatch","Goods ready & dispatch","⇢"],
+    ["supplier-payments","Invoices & payments","＄"]
+  ],
+
+  admin: [
+    ["admin-dashboard","Command centre","⌂"],
+    ["admin-deals","Deal management","▣"],
+    ["admin-suppliers","Supplier comparison","♧"],
+    ["admin-quality","Quality workbench","✓"],
+    ["admin-shipment","Booking & shipment","⇢"],
+    ["admin-finance","Finance","＄"],
+    ["admin-approvals","Pending approvals","◷"],
+    ["admin-reports","Management reports","▦"]
+  ]
+};
+
+let currentPortal = "buyer";
+
+/* CREATE SIDEBAR MENU */
+function renderNavigation() {
+  const nav = document.getElementById("navigation");
+  nav.innerHTML = "";
+
+  portalPages[currentPortal].forEach(([id, label, icon], index) => {
+    const button = document.createElement("button");
+
+    button.innerHTML = `<span>${icon}</span>${label}`;
+    button.className = index === 0 ? "active" : "";
+
+    button.onclick = () => {
+      nav.querySelectorAll("button").forEach(b => {
+        b.classList.remove("active");
+      });
+
+      button.classList.add("active");
+      showPage(id);
+    };
+
+    nav.appendChild(button);
+  });
+}
+
+/* CHANGE WEBSITE PAGE */
+function showPage(id) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  const page = document.getElementById(id);
+
+  if (!page) return;
+
+  page.classList.add("active");
+
+  const label = portalPages[currentPortal].find(item => item[0] === id);
+
+  document.getElementById("crumb").textContent =
+    label ? label[1] : "Overview";
+
+  document.querySelectorAll("#navigation button").forEach((button, index) => {
+    button.classList.toggle(
+      "active",
+      portalPages[currentPortal][index]?.[0] === id
+    );
+  });
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+/* SWITCH BETWEEN BUYER, SUPPLIER AND ADMIN */
+function switchPortal(portal) {
+  currentPortal = portal;
+
+  document.querySelectorAll(".portal-switch button").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.dataset.portal === portal
+    );
+  });
+
+  const names = {
+    buyer: ["Alex Morgan", "International Buyer"],
+    supplier: ["Supplier KER-014", "Kerala Spice Supplier"],
+    admin: ["Arjun Shah", "Trade Administrator"]
+  };
+
+  document.getElementById("userName").textContent = names[portal][0];
+  document.getElementById("userRole").textContent = names[portal][1];
+
+  renderNavigation();
+  showPage(portal + "-dashboard");
+}
+
+/* SELECT PRODUCT AND OPEN ENQUIRY */
+function selectProduct(product) {
+  const dropdown = document.getElementById("enquiryProduct");
+
+  dropdown.value = product;
+
+  showPage("buyer-enquiry");
+}
+
+/* PORTAL BUTTON EVENTS */
+document.querySelectorAll(".portal-switch button").forEach(button => {
+  button.addEventListener("click", () => {
+    switchPortal(button.dataset.portal);
+  });
+});
+
+/* START WEBSITE */
+renderNavigation();
+</script>
+
+<!-- FIGMA HTML TO DESIGN CAPTURE -->
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+
+</body>
+</html>
